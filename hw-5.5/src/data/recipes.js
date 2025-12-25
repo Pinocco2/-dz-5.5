@@ -1,0 +1,38 @@
+export const recipes = [
+  {
+    id: 1,
+    title: "Smoked salmon burger",
+    image: "https://thumbs.dreamstime.com/b/grilled-salmon-burger-delicious-homemade-tomato-lettuce-bun-78171341.jpg",
+    time: 20,
+    servings: 6,
+    calories: 210,
+    difficulty: 0,
+  },
+  {
+    id: 2,
+    title: "Tomatoes With Creamy Feta",
+    image: "https://thumbs.dreamstime.com/b/close-up-colorful-greek-salad-fresh-ingredients-including-feta-cheese-tomatoes-olives-red-onion-served-wooden-372531780.jpg",
+    time: 15,
+    servings: 3,
+    calories: 600,
+    difficulty: 0,
+  },
+  {
+    id: 3,
+    title: "Spicy potato salad",
+    image: "https://realfood.tesco.com/media/images/1400x919-ChatPotatoSalad-87baee32-dc66-4783-8cea-0a51e49c7225-0-1400x919.jpg",
+    time: 30,
+    servings: 2,
+    calories: 320,
+    difficulty: 1,
+  },
+  {
+    id: 4,
+    title: "Chicken Biryani",
+    image: "https://thumbs.dreamstime.com/b/chicken-biryani-spicy-indian-food-top-view-delicious-flavorful-meal-pieces-basmati-rice-traditional-south-asian-served-385333457.jpg",
+    time: 40,
+    servings: 4,
+    calories: 700,
+    difficulty: 3,
+  },
+];
